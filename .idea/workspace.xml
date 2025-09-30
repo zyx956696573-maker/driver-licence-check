@@ -4,28 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="463216b2-08f8-4593-88a5-748a16dabc93" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/serviceuniverse/src/main/java/com/example/serviceuniverse/controller/DriverCheckController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/serviceuniverse/src/main/java/com/example/serviceuniverse/controller/LicenceController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/serviceuniverse/src/main/java/com/example/serviceuniverse/controller/RestExceptionHandler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/serviceuniverse/src/main/java/com/example/serviceuniverse/model/ErrorEnvelope.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/serviceuniverse/src/main/java/com/example/serviceuniverse/model/HolderInfo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/serviceuniverse/src/main/java/com/example/serviceuniverse/model/LicenceStatusRequest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/serviceuniverse/src/main/java/com/example/serviceuniverse/model/LicenceStatusResponse.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/serviceuniverse/src/main/java/exception/InvalidInputException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/serviceuniverse/src/main/java/exception/UpstreamUnavailableException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/serviceuniverse/src/test/java/com/example/serviceuniverse/controller/HospitalController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/serviceuniverse/src/test/java/http/licence-status.http" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/serviceuniversreact/src/app/driver-check/page.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/serviceuniverse/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/serviceuniverse/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/serviceuniverse/src/main/java/com/example/serviceuniverse/config/WebConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/serviceuniverse/src/main/java/com/example/serviceuniverse/config/WebConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/serviceuniversreact/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/serviceuniversreact/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/serviceuniversreact/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/serviceuniversreact/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/serviceuniversreact/src/app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/serviceuniversreact/src/app/layout.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/serviceuniversreact/src/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/serviceuniversreact/src/app/page.tsx" afterDir="false" />
-    </list>
+    <list default="true" id="463216b2-08f8-4593-88a5-748a16dabc93" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
