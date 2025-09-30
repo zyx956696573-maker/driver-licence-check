@@ -1,0 +1,35 @@
+### 成功用例（期望 200）
+POST http://localhost:8080/licences/status
+Content-Type: application/json
+
+{
+  "licenceNumber": "A12345678",
+  "issuingState": "NSW",
+  "givenName": "JANE",
+  "familyName": "DOE",
+  "dateOfBirth": "1995-04-12"
+}
+
+### 业务不匹配（期望 400，code=NO_MATCH）
+POST http://localhost:8080/licences/status
+Content-Type: application/json
+
+{
+  "licenceNumber": "Z9999",
+  "issuingState": "NSW",
+  "givenName": "JANE",
+  "familyName": "DOE",
+  "dateOfBirth": "1995-04-12"
+}
+
+### 上游不可用（期望 503，code=UPSTREAM_UNAVAILABLE）
+POST http://localhost:8080/licences/status
+Content-Type: application/json
+
+{
+  "licenceNumber": "DOWN",
+  "issuingState": "NSW",
+  "givenName": "JANE",
+  "familyName": "DOE",
+  "dateOfBirth": "1995-04-12"
+}

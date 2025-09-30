@@ -1,8 +1,29 @@
-# Default ignored files
-/shelf/
-/workspace.xml
-# Editor-based HTTP Client requests
-/httpRequests/
-# Datasource local storage ignored files
-/dataSources/
-/dataSources.local.xml
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Maven
+target/
+
+# Spring Boot
+*.log
+
+# Node / Next.js
+node_modules/
+.next/
+dist/
+build/
+
+# Dependency lockfiles
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Mac
+.DS_Store
+
+# Env files
+.env
+.env.local
+.env.*.local
